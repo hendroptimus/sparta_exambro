@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SpartaExam" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/sparta_navy</item>
+        <item name="colorPrimaryVariant">@color/sparta_navy_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/sparta_teal</item>
+        <item name="colorSecondaryVariant">@color/sparta_teal</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorError">@color/sparta_error</item>
+        <item name="android:colorBackground">@color/sparta_surface</item>
+        <item name="android:statusBarColor">@color/sparta_navy</item>
+        <item name="android:navigationBarColor">@color/sparta_navy_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.SpartaExam.Dialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="colorPrimary">@color/sparta_navy</item>
+        <item name="colorSecondary">@color/sparta_teal</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.SpartaExam.DialogButton.Positive</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.SpartaExam.DialogButton.Negative</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.SpartaExam.DialogButton.Neutral</item>
+    </style>
+
+    <style name="Widget.SpartaExam.DialogButton.Positive" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/sparta_navy</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.SpartaExam.DialogButton.Negative" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/sparta_text_secondary</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.SpartaExam.DialogButton.Neutral" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/sparta_error</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+</resources>

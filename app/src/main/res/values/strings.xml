@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sparta Exam</string>
+    <string name="school_full_title">Sparta Exam - SMKN 3 Tanjungpandan</string>
+    <string name="school_subtitle">Browser Ujian Resmi</string>
+
+    <!-- Security & Navigation Messages -->
+    <string name="exam_back_blocked_toast">Anda tidak dapat keluar sebelum Pengawas membuka izin.</string>
+    <string name="exam_lock_notice">Mode Ujian Aktif — Layar dikunci hingga Pengawas membuka izin keluar.</string>
+    <string name="exam_pause_warning_title">Peringatan Pengawasan Ujian</string>
+    <string name="exam_pause_warning_message">Sistem mendeteksi aplikasi ditinggalkan atau kehilangan fokus selama ujian berlangsung (Total tercatat: %1$d kali). Aktivitas ini dapat dilaporkan kepada Pengawas.</string>
+    <string name="exam_pause_warning_button">Kembali ke Ujian</string>
+    <string name="exam_exit_unlocked_title">Izin Keluar Dibuka</string>
+    <string name="exam_exit_unlocked_message">Pengawas telah membuka izin keluar ujian. Anda dapat kembali ke halaman login atau menutup aplikasi dengan aman.</string>
+    <string name="action_back_to_login">Kembali ke Login</string>
+    <string name="action_close_app">Tutup Aplikasi</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_verify">Masuk</string>
+    <string name="action_save_reload">Simpan &amp; Muat</string>
+    <string name="action_retry">Coba Lagi</string>
+    <string name="action_server_settings">Pengaturan Server</string>
+    <string name="action_emergency_exit">Keluar Darurat</string>
+    <string name="action_change_pin">Ubah PIN Admin</string>
+
+    <!-- Error & Setup States -->
+    <string name="error_title">Koneksi Terputus</string>
+    <string name="error_message">Tidak dapat terhubung ke server ujian saat ini. Pastikan perangkat terhubung ke jaringan sekolah dan server ujian sudah aktif.</string>
+    <string name="error_hint_wifi">Periksa koneksi Wi-Fi atau jaringan lokal ruang ujian Anda.</string>
+    <string name="setup_title">Konfigurasi Server Ujian</string>
+    <string name="setup_message">Alamat server ujian sekolah belum diatur. Panitia atau teknisi dapat mengatur alamat server menggunakan PIN Admin.</string>
+    <string name="setup_badge">Persiapan Awal</string>
+
+    <!-- Loading -->
+    <string name="loading_text">Memuat halaman ujian…</string>
+
+    <!-- Admin PIN & Settings Dialog -->
+    <string name="admin_pin_title">Akses Teknisi / Panitia</string>
+    <string name="admin_pin_subtitle">Masukkan PIN Admin untuk membuka pengaturan server atau keluar darurat.</string>
+    <string name="admin_pin_hint">PIN Admin</string>
+    <string name="admin_pin_wrong">PIN Admin tidak sesuai.</string>
+    <string name="admin_settings_title">Pengaturan Server Ujian</string>
+    <string name="admin_settings_subtitle">Tentukan alamat server website ujian (mendukung HTTP lokal maupun HTTPS).</string>
+    <string name="admin_url_hint">Alamat Server (Base URL)</string>
+    <string name="admin_url_helper">Contoh: http://192.168.1.10/sparta-browser/</string>
+    <string name="admin_url_invalid">Alamat server harus diawali http:// atau https:// dan valid.</string>
+    <string name="admin_url_saved">Alamat server berhasil diperbarui.</string>
+    <string name="admin_pin_change_title">Ubah PIN Admin</string>
+    <string name="admin_pin_new_hint">PIN Baru (minimal 4 digit)</string>
+    <string name="admin_pin_confirm_hint">Ulangi PIN Baru</string>
+    <string name="admin_pin_too_short">PIN minimal 4 angka.</string>
+    <string name="admin_pin_mismatch">Konfirmasi PIN tidak cocok.</string>
+    <string name="admin_pin_changed">PIN Admin berhasil diperbarui.</string>
+    <string name="admin_emergency_confirm_title">Konfirmasi Keluar Darurat</string>
+    <string name="admin_emergency_confirm_message">Kunci layar akan dilepas dan aplikasi akan ditutup. Lanjutkan?</string>
+    <string name="admin_hotspot_desc">Area akses pengaturan admin</string>
+
+    <!-- Status Bar / Helpers -->
+    <string name="file_chooser_title">Pilih file atau gambar untuk diunggah</string>
+    <string name="file_chooser_error">Tidak ada aplikasi pemilih file yang tersedia.</string>
+    <string name="logo_content_desc">Logo Sparta Exam SMKN 3 Tanjungpandan</string>
+    <string name="error_icon_desc">Ikon koneksi terputus</string>
+    <string name="setup_icon_desc">Ikon konfigurasi server</string>
+    <string name="ssl_error_title">Sertifikat Keamanan Tidak Valid</string>
+    <string name="ssl_error_message">Koneksi HTTPS ke server tidak dapat diverifikasi. Periksa tanggal/waktu perangkat atau hubungi teknisi sekolah.</string>
+    <string name="ssl_error_close">Tutup</string>
+
+    <!-- Strict Violation Lock Screen -->
+    <string name="violation_lock_badge">Sesi Terkunci</string>
+    <string name="violation_lock_title">Ujian Dikunci Sementara</string>
+    <string name="violation_lock_message">Anda terdeteksi keluar atau berpindah dari halaman ujian sebanyak %1$d kali (batas maksimal: %2$d kali). Aktivitas ini telah dicatat dan dikirim ke server ujian.</string>
+    <string name="violation_lock_server_reason">Sesi ujian Anda dikunci oleh server/Pengawas (%1$d kali pelanggaran tercatat).</string>
+    <string name="violation_lock_waiting">Menunggu izin Pengawas untuk melanjutkan…</string>
+    <string name="violation_lock_check_now">Cek Status Pengawas</string>
+    <string name="violation_lock_checking">Memeriksa status dari server…</string>
+    <string name="violation_lock_still_locked">Sesi masih terkunci. Hubungi Pengawas di ruang ujian.</string>
+    <string name="violation_lock_unlocked_toast">Izin Pengawas diterima. Ujian dapat dilanjutkan.</string>
+    <string name="violation_lock_admin_unlock">Buka Kunci (Pengawas / Admin)</string>
+    <string name="violation_lock_icon_desc">Ikon sesi ujian terkunci</string>
+    <string name="admin_max_violations_hint">Batas Maks. Pelanggaran (1–10)</string>
+    <string name="admin_max_violations_helper">1 = langsung kunci pada pelanggaran pertama</string>
+    <string name="admin_max_violations_invalid">Masukkan angka antara 1 sampai 10.</string>
+    <string name="admin_unlock_session_button">Buka Kunci Pelanggaran &amp; Reset</string>
+    <string name="admin_unlock_session_done">Kunci pelanggaran dibuka dan hitungan direset.</string>
+</resources>

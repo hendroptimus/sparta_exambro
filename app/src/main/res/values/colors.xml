@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sparta_navy">#FF0F2942</color>
+    <color name="sparta_navy_dark">#FF091B2C</color>
+    <color name="sparta_navy_light">#FF1A3E61</color>
+    <color name="sparta_blue">#FF1D4ED8</color>
+    <color name="sparta_blue_container">#FFE0ECFF</color>
+    <color name="sparta_teal">#FF0D9488</color>
+    <color name="sparta_teal_soft">#FFCCFBF1</color>
+    <color name="sparta_gold">#FFD97706</color>
+    <color name="sparta_gold_soft">#FFFEF3C7</color>
+    <color name="sparta_error">#FFDC2626</color>
+    <color name="sparta_error_soft">#FFFEE2E2</color>
+    <color name="sparta_surface">#FFF4F7FB</color>
+    <color name="sparta_card">#FFFFFFFF</color>
+    <color name="sparta_border">#FFE2E8F0</color>
+    <color name="sparta_text_primary">#FF0F172A</color>
+    <color name="sparta_text_secondary">#FF475569</color>
+    <color name="sparta_text_muted">#FF64748B</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

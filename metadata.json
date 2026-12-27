@@ -1,0 +1,6 @@
+{
+  "name": "Sparta Exam",
+  "description": "Exam Browser berbasis WebView untuk SMKN 3 Tanjungpandan dengan pengamanan mode ujian, Screen Pinning, dan pemantauan status pengawas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
